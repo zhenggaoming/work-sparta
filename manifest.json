@@ -1,0 +1,149 @@
+{
+    "name" : "Uxpres Job",
+    "appid" : "__UNI__3BE5E0F",
+    "description" : "Uxpres Job",
+    "versionName" : "1.0.6",
+    "versionCode" : 200,
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {},
+        "distribute" : {
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.ACCESS_CHECKIN_PROPERTIES\"/>",
+                    "<uses-permission android:name=\"android.permission.MANAGE_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_SMS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_USER_DICTIONARY\"/>",
+                    "<uses-permission android:name=\"android.permission.RECEIVE_MMS\"/>",
+                    "<uses-permission android:name=\"android.permission.RECEIVE_SMS\"/>",
+                    "<uses-permission android:name=\"android.permission.RECEIVE_WAP_PUSH\"/>",
+                    "<uses-permission android:name=\"android.permission.SEND_SMS\"/>",
+                    "<uses-permission android:name=\"android.permission.USE_CREDENTIALS\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SMS\"/>"
+                ]
+            },
+            "ios" : {
+                "privacyDescription" : {
+                    "NSPhotoLibraryUsageDescription" : "需要获取相册权限来进行上传个人头像照片，如禁止将无法更换个人头像",
+                    "NSPhotoLibraryAddUsageDescription" : "需要获取相机权限来进行拍照上传个人头像照片，如禁止将无法更换个人头像",
+                    "NSCameraUsageDescription" : "需要获取摄像头权限来进行视频通话，如禁止将无法使用视频通话",
+                    "NSMicrophoneUsageDescription" : "需要获取麦克风权限来进行语音通话，如禁止将无法使用语音通话",
+                    "NSContactsUsageDescription" : "需要获取通讯录权限，方便拨打电话，如禁止的话将无法使用"
+                },
+                "dSYMs" : false
+            },
+            "sdkConfigs" : {
+                "oauth" : {
+                    "weixin" : {
+                        "appid" : "wx6076483420dcb563",
+                        "appsecret" : "7035cf5ddafadd2d9bfdb399badf9255",
+                        "UniversalLinks" : "https://wx.gzyz1.com/ulinks/"
+                    }
+                },
+                "payment" : {},
+                "push" : {
+                    "unipush" : {}
+                },
+                "share" : {
+                    "weixin" : {
+                        "appid" : "wx6076483420dcb563",
+                        "UniversalLinks" : "https://wx.gzyz1.com/ulinks/"
+                    }
+                },
+                "ad" : {}
+            },
+            "icons" : {
+                "android" : {
+                    "hdpi" : "unpackage/res/icons/72x72.png",
+                    "xhdpi" : "unpackage/res/icons/96x96.png",
+                    "xxhdpi" : "unpackage/res/icons/144x144.png",
+                    "xxxhdpi" : "unpackage/res/icons/192x192.png"
+                },
+                "ios" : {
+                    "appstore" : "unpackage/res/icons/1024x1024.png",
+                    "ipad" : {
+                        "app" : "unpackage/res/icons/76x76.png",
+                        "app@2x" : "unpackage/res/icons/152x152.png",
+                        "notification" : "unpackage/res/icons/20x20.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "proapp@2x" : "unpackage/res/icons/167x167.png",
+                        "settings" : "unpackage/res/icons/29x29.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "spotlight" : "unpackage/res/icons/40x40.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png"
+                    },
+                    "iphone" : {
+                        "app@2x" : "unpackage/res/icons/120x120.png",
+                        "app@3x" : "unpackage/res/icons/180x180.png",
+                        "notification@2x" : "unpackage/res/icons/40x40.png",
+                        "notification@3x" : "unpackage/res/icons/60x60.png",
+                        "settings@2x" : "unpackage/res/icons/58x58.png",
+                        "settings@3x" : "unpackage/res/icons/87x87.png",
+                        "spotlight@2x" : "unpackage/res/icons/80x80.png",
+                        "spotlight@3x" : "unpackage/res/icons/120x120.png"
+                    }
+                }
+            },
+            "splashscreen" : {
+                "android" : {
+                    "hdpi" : "E:/云中医素材/icon/480.png",
+                    "xhdpi" : "E:/云中医素材/icon/720.png",
+                    "xxhdpi" : "E:/云中医素材/icon/1080.png"
+                },
+                "ios" : {
+                    "iphone" : {
+                        "portrait-896h@3x" : "E:/云中医素材/icon/1242.png",
+                        "portrait-896h@2x" : "E:/云中医素材/icon/828.png",
+                        "iphonex" : "E:/云中医素材/icon/1125.png",
+                        "retina55" : "E:/云中医素材/icon/1242_2208.png",
+                        "retina47" : "E:/云中医素材/icon/750.png",
+                        "retina47l" : "",
+                        "retina40" : "E:/云中医素材/icon/640.png",
+                        "retina40l" : "",
+                        "retina35" : "E:/云中医素材/icon/640_960.png"
+                    }
+                },
+                "androidStyle" : "common",
+                "iosStyle" : "common"
+            }
+        },
+        "nativePlugins" : {}
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "usingComponents" : true,
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        }
+    },
+    "h5" : {},
+    "locale" : "en"
+}
+// "devServer" : {
+//     "https" : false,
+//     "port" : 8091,
+//     "disableHostCheck" : true,
+//     "proxy" : {
+//         //这里的/api标记了以/api开头的接口需要使用此代理，会将下方的target拼接到接口的最前面
+//         "/api" : {
+//             "target" : "http://192.168.3.34:13020/", //需要代理到的指定服务器
+//             "changeOrigin" : true,
+//             "secure" : true,
+//             "pathRewrite" : {
+//                 //路径重写，将接口路径中以/api开头的部分替换掉
+//                 "^/api" : ""
+//             }
+//         }
+//     }
+// }
+
