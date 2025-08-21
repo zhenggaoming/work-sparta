@@ -1,0 +1,419 @@
+{
+	"easycom": {
+	  "autoscan": true,
+	  "custom": {
+	    "^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+	  }
+	},
+  "pages": [
+    {
+      "path": "pages/public/index",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": false,
+          "animationType": "slide-in-bottom",
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/login",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/user/user",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/order/order",
+      "style": {
+        "navigationBarTitleText": "Order List",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/user/orderrw/order",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/user/orderrw/orderinfo",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/hosting/hosting",
+      "style": {
+        "navigationBarTitleText": "托管",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": {
+            "backgroundColor": "#FFB400",
+            "titleColor": "#fff"
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/hosting/hosting_second",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/hosting/hosting_details",
+      "style": {
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/job/job_detail",
+      "style": {
+        "navigationBarTitleText": "Job Detail",
+        "navigationBarTextStyle": "white",
+        "app-plus": {
+          "titleNView": {
+            "backgroundColor": "#015DFF",
+            "titleColor": "#fff"
+          }
+        }
+      }
+    },
+    {
+      "path": "pages/bank/bank_manage",
+      "style": {
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "white",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/bank/add_bank",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/settings/update_password/paypwd",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/settings/update_password/editpwd",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/settings/update_password/paypwd2",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/wallet",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/balance",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/recharge/recharge",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/withdraw/withdraw",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/recharge/recharge_record",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/withdraw/withdraw_record",
+      "style": {
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true,
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/regiest/regiest",
+      "style": {
+        "navigationBarTitleText": "",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/regiest/regiest2",
+      "style": {
+        "navigationBarTitleText": "登陆密码设置",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/regiest/regiest3",
+      "style": {
+        "navigationBarTitleText": "支付密码设置",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/forgot_password/forgot_password",
+      "style": {
+        "navigationBarTitleText": "重置密码",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/public/forgot_password/forgot_password2",
+      "style": {
+        "navigationBarTitleText": "Reset Password",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/job/joblist",
+      "style": {
+        "navigationBarTitleText": "Job List"
+      }
+    },
+    {
+      "path": "pages/center/security-center",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/center/feedback",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/center/contactCustomerService",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/center/about-us",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/center/security-questions",
+      "style": {
+        "navigationStyle": "custom",
+        "app-plus": {
+          "bounce": "none"
+        }
+      }
+    },
+    {
+      "path": "pages/wallet/balance-detail",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+    	"path" : "pages/order/detail",
+    	"style" : 
+    	{
+    		"navigationBarTitleText" : ""
+    	}
+    },
+    {
+    	"path" : "pages/center/help",
+    	"style": {
+    	  "navigationStyle": "custom",
+    	  "app-plus": {
+    	    "bounce": "none"
+    	  }
+    	}
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "U XPres",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": ""
+  },
+  "tabBar": {
+    "color": "#3a3a3a",
+    "selectedColor": "#d1632d",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabar/home.png",
+        "selectedIconPath": "static/tabar/home-selected.png",
+        "text": "Home",
+		"style": {
+		    "app-plus": {
+		      "popGesture": "none" // 解决 APP 端手势冲突
+		    }
+		  }
+      },
+      {
+        "pagePath": "pages/job/joblist",
+        "iconPath": "static/tabar/job_list.png",
+        "selectedIconPath": "static/tabar/job_list-selected.png",
+        "text": "Job"
+      },
+      {
+        "pagePath": "pages/order/order",
+        "iconPath": "static/tabar/order_list.png",
+        "selectedIconPath": "static/tabar/order_list-selected2.png",
+        "text": "Order"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "iconPath": "static/tabar/user.png",
+        "selectedIconPath": "/static/tabar/user-selected.png",
+        "text": "Me"
+      }
+    ]
+  },
+  "condition": {
+    //模式配置，仅开发期间生效
+    "current": 0,
+    //当前激活的模式(list 的索引项)
+    "list": [
+      {
+        "name": "",
+        //模式名称
+        "path": "",
+        //启动页面，必选
+        "query": ""
+        //启动参数，在页面的onLoad函数里面得到
+      }
+    ]
+  }
+}
